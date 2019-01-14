@@ -16,3 +16,7 @@
 - [onUpdated](https://github.com/Siubaak/kurge/wiki/onUpdated)
 - [onBeforeUnMount](https://github.com/Siubaak/kurge/wiki/onBeforeUnMount)
 - [onUnMounted](https://github.com/Siubaak/kurge/wiki/onUnMounted)
+
+## Other hooks
+
+- [useRefs](https://github.com/Siubaak/kurge/wiki/useRefs)
