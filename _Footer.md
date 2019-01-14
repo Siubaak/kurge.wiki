@@ -1,1 +1,1 @@
-# Kurge &middot; [![npm version](https://img.shields.io/npm/v/kurge.svg?style=flat)](https://www.npmjs.com/package/kurge) [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/Siubaak/kurge/blob/master/LICENSE)
+Kurge &middot; [![npm version](https://img.shields.io/npm/v/kurge.svg?style=flat)](https://www.npmjs.com/package/kurge) [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/Siubaak/kurge/blob/master/LICENSE)
