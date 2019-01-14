@@ -1,3 +1,4 @@
 Welcome to the Kurge documentation!
 
-It's still under construction.
+- [Get Started](https://github.com/Siubaak/kurge/wiki/Get-Started)
+- [Documentation](https://github.com/Siubaak/kurge/wiki/Documentation)
