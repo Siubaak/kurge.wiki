@@ -1,1 +1,3 @@
-Welcome to the kurge wiki!
+Welcome to the Kurge documentation!
+
+It's still under construction.
